@@ -1,0 +1,11 @@
+name: Build Aggressive Camber
+
+on:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: echo "Workflow detected successfully"
